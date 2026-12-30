@@ -843,7 +843,14 @@
     }
 
   </style>
-</head>
+<style id="sono-line-style">
+.sono-line-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;margin:16px 0;text-align:center}
+.sono-line-row p{width:100%;max-width:100%;margin:0;font-size:.9rem;line-height:1.65;color:inherit}
+a.sono-line-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:10px 18px;border:1px solid #b2905e;border-radius:6px;background:#fffaf1;color:#68533f;font-weight:600;font-size:.95rem;line-height:1.5;text-align:center;text-decoration:none;white-space:normal;overflow-wrap:anywhere}
+a.sono-line-button:hover{box-shadow:0 2px 8px #0002;text-decoration:underline}a.sono-line-button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.sono-line-foot{display:flex;justify-content:center;margin:12px 0}
+@media(max-width:480px){.sono-line-row{margin:12px 0}a.sono-line-button{max-width:100%;padding:10px 15px}}
+</style></head>
 
 <body>
 
@@ -1011,7 +1018,7 @@
         <h2 class="reading-title">人生の現在地を知る<br>総合鑑定</h2>
         <div class="ornament"></div><p class="reading-copy">時光 × タロット × ダイス × オラクル<br><br>人生のテーマ、今の課題、これからの選択。<br>4つの視点を重ねて、あなただけの道標を鑑定書に。</p>
         <div data-newyear-show hidden style="background:#fff3e1;border:1px solid #c5a16b;padding:14px;margin:16px auto;color:#843c32;max-width:480px;"><strong>2027年 新春お年玉鑑定</strong><br>1月7日まで・先着10名様<br><strong>霊眞オラクルカード現物版 500円割引券付き</strong></div><p data-newyear-text="お年玉価格：PDF 2,027円 ／ 郵送 3,500円（国内送料込み）">PDF 3,500円 ／ 郵送 5,000円（国内送料込み）</p>
-        <a class="main-button" href="life-reading.html">鑑定内容・料金・お申し込み <span aria-hidden="true">→</span></a>
+        <a class="main-button" href="life-reading.html">鑑定内容・料金・お申し込み <span aria-hidden="true">→</span></a><div class="sono-line-row"><p>お申し込み前のご質問や、鑑定後のお問い合わせに。</p><a class="sono-line-button" href="https://lin.ee/X2J57kK">LINEで鑑定について相談する</a></div>
       </div></div>
     </section>
 
@@ -1245,7 +1252,7 @@
       © 2026 Tarot Letter
     </p>
 
-  </footer>
+  <div class="sono-line-foot"><a class="sono-line-button" href="https://lin.ee/X2J57kK">Sono公式LINE</a></div></footer>
 
   <script>
     const menuButton = document.getElementById("menuButton");
